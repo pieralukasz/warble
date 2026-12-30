@@ -26,9 +26,9 @@ Wersja na Windows jest w katalogu `windows/` tego repozytorium (Rust + Tauri). W
 
 1. Otwórz stronę wydań: https://github.com/pieralukasz/warble/releases i wybierz najnowsze wydanie z nazwą zaczynającą się od `windows-v`.
 2. Pobierz plik `Warble_<wersja>_x64-setup.exe` (instalator) i uruchom go. Instaluje się tylko dla bieżącego użytkownika, bez uprawnień administratora.
-   - Pobranie z PowerShell (przykład dla wersji 0.1.0):
+   - Pobranie z PowerShell (przykład dla wersji 0.1.1):
      ```powershell
-     $url = "https://github.com/pieralukasz/warble/releases/download/windows-v0.1.0/Warble_0.1.0_x64-setup.exe"
+     $url = "https://github.com/pieralukasz/warble/releases/download/windows-v0.1.1/Warble_0.1.1_x64-setup.exe"
      $out = "$env:USERPROFILE\Downloads\Warble-setup.exe"
      Invoke-WebRequest $url -OutFile $out
      Start-Process $out -Wait
