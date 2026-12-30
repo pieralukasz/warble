@@ -37,7 +37,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~\AppData\Local\io.github.pieralukasz.warble\models
-          key: parakeet-tdt-0.6b-v3-int8-8f23f0c
+          key: parakeet-tdt-0.6b-v3-int8-a332dd0
 
       # warble.exe is a windowed program: PowerShell only waits for it when
       # its output is piped, hence `| Out-Host`.

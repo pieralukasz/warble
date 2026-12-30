@@ -1,6 +1,6 @@
 [package]
 name = "warble-windows"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Warble for Windows: hold a key, speak, let go. Local dictation with NVIDIA Parakeet."
 license = "MIT"
