@@ -9,7 +9,8 @@ use std::path::{Path, PathBuf};
 pub const MODEL_NAME: &str = "parakeet-tdt-0.6b-v3-int8";
 const REPO: &str = "istupakov/parakeet-tdt-0.6b-v3-onnx";
 /// Pinned revision, so a change upstream cannot swap the files under us.
-const REVISION: &str = "8f23f0c03c8761650bdb5b40aaf3e40d2c15f1ce";
+/// This is the commit behind the `onnx-asr-v0.13` tag: untagged ones can disappear.
+const REVISION: &str = "a332dd0b85e0d8c8486ef1b833aea3e89213d725";
 
 pub struct ModelFile {
     pub name: &'static str,
