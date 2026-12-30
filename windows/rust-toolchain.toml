@@ -1,0 +1,5 @@
+# Cargo 1.100 changed the build directory layout, and the build script of
+# ort-sys 2.0.0-rc.12 (pinned in Cargo.toml) breaks on it. Unpin when ort moves on.
+[toolchain]
+channel = "1.99.1"
+profile = "minimal"
