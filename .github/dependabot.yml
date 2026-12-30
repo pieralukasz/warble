@@ -51,3 +51,27 @@ updates:
     groups:
       github-actions:
         patterns: ["*"]
+  # Windows app (Cargo.lock).
+  - package-ecosystem: "cargo"
+    directory: "/windows"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Europe/Warsaw"
+    cooldown:
+      default-days: 3
+      semver-major-days: 14
+    open-pull-requests-limit: 5
+    ignore:
+      # transcribe-rs needs exactly 2.0.0-rc.12: rc.13+ changed the API it calls.
+      - dependency-name: "ort"
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+    groups:
+      minor-patch:
+        update-types: ["minor", "patch"]
+      security:
+        applies-to: "security-updates"
+        patterns: ["*"]
