@@ -37,7 +37,7 @@ transcribe-rs = { version = "0.3.12", features = ["onnx"] }
 ort = "=2.0.0-rc.12"
 enigo = "0.6"
 arboard = "3"
-ureq = "2"
+ureq = "3"
 sha2 = "0.10"
 
 [target.'cfg(windows)'.dependencies]
