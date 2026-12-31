@@ -30,7 +30,7 @@ chrono = { version = "0.4", default-features = false, features = ["clock", "serd
 regex = "1"
 dirs = "6"
 log = "0.4"
-cpal = "0.15"
+cpal = "0.18"
 hound = "3.5"
 transcribe-rs = { version = "0.3.12", features = ["onnx"] }
 # transcribe-rs asks for ort ^2.0.0-rc.12, but rc.13+ changed the API it calls.
